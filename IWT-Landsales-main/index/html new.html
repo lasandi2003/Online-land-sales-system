@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verified Ads</title>
+    <style>
+        /* Style for the ads container */
+        .ads-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px; /* Space between ads */
+        }
+        
+        /* Style for each ad */
+        .ad {
+            border: 2px solid #ddd; /* Border around each ad */
+            padding: 10px; /* Space inside the border */
+            border-radius: 8px; /* Rounded corners for the border */
+            width: 250px; /* Fixed width for each ad */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Light shadow for better appearance */
+        }
+        
+        /* Style for ad images to make them smaller and responsive */
+        .ad img {
+            width: 100%; /* Make the image fill the container width */
+            height: auto; /* Maintain aspect ratio */
+            max-width: 200px; /* Set maximum width for images */
+            border-radius: 5px; /* Rounded corners for the image */
+        }
+        
+        .more-content {
+            display: none;
+        }
+        
+        .verified {
+            color: green;
+            font-weight: bold;
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background: rgba(0,0,0,0.4);
+            padding-top: 60px;
+        }
+        
+        .modal-content {
+            background: #fff;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        .close:hover {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        button {
+            background-color: #4CAF50; /* Green background */
+            color: white; /* White text */
+            border: none; /* Remove borders */
+            padding: 10px 20px; /* Add padding */
+            text-align: center; /* Center text */
+            text-decoration: none; /* Remove underline */
+            display: inline-block; /* Make button inline */
+            font-size: 16px; /* Set font size */
+            margin: 4px 2px; /* Add margin */
+            cursor: pointer; /* Pointer cursor on hover */
+            border-radius: 5px; /* Rounded corners */
+        }
+        
+        button:hover {
+            background-color: #45a049; /* Darker green on hover */
+        }
+    </style>
+</head>
+<body>
+    <section class="verified-ads">
+        <h1>Sale</h1>
+        <div class="ads-row">
+            <div class="ad">
+                <img src="images/s1.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 10,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Colombo</p>
+                <button onclick="openModal('ad11')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s2.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 11,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Galle</p>
+                <button onclick="openModal('ad12')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s3.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 8,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Matara</p>
+                <button onclick="openModal('ad13')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s4.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 7,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Kandy</p>
+                <button onclick="openModal('ad14')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s5.jpg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 8,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Kandy</p>
+                <button onclick="openModal('ad15')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s6.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 6,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Gampaha</p>
+                <button onclick="openModal('ad16')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s7.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 11,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Gampaha</p>
+                <button onclick="openModal('ad17')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s8.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 10,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Colombo</p>
+                <button onclick="openModal('ad18')">Inquire</button>
+
+            </div>
+            <div class="ad">
+                <img src="images/s9.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 9,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Gampaha</p>
+                <button onclick="openModal('ad19')">Inquire</button>
+
+            </div>
+            <!-- Additional ads can be added here -->
+            <span id="dots">...</span>
+            <div id="more" class="more-content">
+                <div class="ad">
+                    <img src="images/s10.jpeg" alt="Ad 1">
+                    <div class="verified">Sale</div>
+                    <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                    <p>Price: Rs. 7,300,000</p>
+                    <p>Contact: 123-456-7890</p>
+                    <p>Colombo</p>
+                    <button onclick="openModal('ad20')">Inquire</button>
+            </div>
+                <!-- Hidden additional ads can be added here -->
+            </div>
+            <button id="seeMoreButton">See More</button>
+        </div>
+    </section>
+
+    <!-- The Modal -->
+    <div id="inquiryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Inquire About Ad</h2>
+            <form id="inquiryForm">
+                <label for="adId">Ad ID:</label>
+                <input type="text" id="adId" name="adId" readonly><br><br>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                <input type="submit" value="Send Inquiry">
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function toggleContent() {
+            const dots = document.getElementById("dots");
+            const moreText = document.getElementById("more");
+            const btnText = document.getElementById("seeMoreButton");
+
+            if (moreText.style.display === "none") {
+                moreText.style.display = "block";
+                dots.style.display = "none";
+                btnText.textContent = "See Less";
+            } else {
+                moreText.style.display = "none";
+                dots.style.display = "inline";
+                btnText.textContent = "See More";
+            }
+        }
+
+        function openModal(adId) {
+            document.getElementById("adId").value = adId;
+            document.getElementById("inquiryModal").style.display = "block";
+        }
+
+        function closeModal() {
+            document.getElementById("inquiryModal").style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target === document.getElementById("inquiryModal")) {
+                closeModal();
+            }
+        }
+
+        // Add event listener to the See More button
+        document.getElementById("seeMoreButton").addEventListener("click", toggleContent);
+        //Gampaha: ad16, ad17, ad19
+//Kaluthara: Not applicable
+//Colombo: ad11, ad18, ad20 (from "See More" section)
+//Kandy: ad14, ad15
+//Galle: ad12
+//Matara: ad13
+    </script>
+    
+</body>
+</html>

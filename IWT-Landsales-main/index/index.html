@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Prime Plots</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    
+    <header>
+        
+        <div class="logo"><img src="images/logo.jpg"></div>
+    <!-- Main container holding the user icon and greeting text -->
+    <div class="user-container">
+        <!-- Placeholder image for the user icon -->
+        <img src="images/user.png" alt="User Icon">
+
+        <!-- Greeting text next to the image -->
+        <div class="greeting">
+            <p>Hello! <br><a href="#">Username</a></p> <!-- 'Hello' message and clickable username link -->
+        </div>
+    </div>
+        <div class="frame">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Property Advertising</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li>
+                    <a href="#" class="btn" onclick="navigateToPage('register.html')">Register</a>
+                    <a href="#" class="btn" onclick="navigateToPage('login.html')">Login</a>
+                    </div>
+                </li>
+            </ul>
+            <script>
+                function navigateToPage(page) {
+                    window.location.href = page;
+                }
+            </script>
+        </nav>
+        </div>
+    </header>
+    <section class="carousel">
+    </head>
+    <body>
+        <div class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad1.jpg" alt="Land 1"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad2.jpg" alt="Land 2"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad3.jpg" alt="Land 3"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad4.jpg" alt="Land 4"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad5.jpg" alt="Land 5"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad1.jpg" alt="Land 1"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad2.jpg" alt="Land 2"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad3.jpg" alt="Land 3"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad4.jpg" alt="Land 4"></a>
+                    
+                </div>
+                <div class="slide">
+                    <a href="more-ads.html"><img src="images/ad5.jpg" alt="Land 5"></a>
+                    
+                </div>  
+                </div>
+                
+            <div class="nav">
+                <button id="prev">Prev</button>
+                <button id="next">Next</button>
+            </div>
+        </div>
+  
+    </section>
+    
+    <section class="search-bar">
+        <form id="searchForm">
+            <select id="category" name="category">
+                <option value="">Select Category</option>
+                <option value="Verified">Verified</option>
+                <option value="Rent">Rent</option>
+                <option value="Lease">Lease</option>
+                <option value="Sale">Sale</option>
+            </select>
+            <select id="district" name="district">
+                <option value="">Select District</option>
+                <option value="ampara">Ampara</option>
+                <option value="anuradhapura">Anuradhapura</option>
+                <option value="badulla">Badulla</option>
+                <option value="batticaloa">Batticaloa</option>
+                <option value="colombo">Colombo</option>
+                <option value="galle">Galle</option>
+                <option value="gampaha">Gampaha</option>
+                <option value="hambantota">Hambantota</option>
+                <option value="jaffna">Jaffna</option>
+                <option value="kalutara">Kalutara</option>
+                <option value="kandy">Kandy</option>
+                <option value="kegalle">Kegalle</option>
+                <option value="kilinochchi">Kilinochchi</option>
+                <option value="kurunegala">Kurunegala</option>
+                <option value="mannar">Mannar</option>
+                <option value="matale">Matale</option>
+                <option value="matara">Matara</option>
+                <option value="monaragala">Monaragala</option>
+                <option value="mullaitivu">Mullaitivu</option>
+                <option value="nuwara-eliya">Nuwara Eliya</option>
+                <option value="polonnaruwa">Polonnaruwa</option>
+                <option value="puttalam">Puttalam</option>
+                <option value="ratnapura">Ratnapura</option>
+                <option value="trincomalee">Trincomalee</option>
+                <option value="vavuniya">Vavuniya</option>
+            </select>
+            <input type="text" placeholder="Type here...">
+            <button type="submit">Search</button> 
+        </form>
+    </section><br>
+    
+    <hr size="auto">
+    <section class="verified-ads">
+        <h1>Verified Ads</h1>
+        <div>
+            <div class="ads-row">
+                <div class="ad">
+                    <a href="more-ads.html"><img src="images/vv1.jpg" alt="Ad 1"></a>
+                    <div class="verified">Verified</div>
+                </div>
+                <div class="ad">
+                    <a href="more-ads.html"><img src="images/vv2.jpg" alt="Ad 2"></a>
+                    <div class="verified">Verified</div>
+                </div>
+                <div class="ad">
+                    <a href="more-ads.html"><img src="images/vv3.jpg" alt="Ad 3"></a>
+                    <div class="verified">Verified</div>
+                </div>
+                <div class="ad">
+                    <a href="more-ads.html"><img src="images/vv4.jpg" alt="Ad 4"></a>
+                    <div class="verified">Verified</div>
+                </div>
+                <span id="dots">...</span>
+                <a href="more-ads.html"><button>See More</button></a>
+            </div>
+        </div>
+    </section>
+    <hr size="auto">
+    <section class="rent-lease">
+        <h2 class="h2">Rent/Lease</h2>
+        <section class="verified-ads">
+  
+            <div class="ads-row">
+                <div class="ad">
+                    <img src="images/rr9.jpg" alt="Ad 1">
+                    <div class="verified">Lease</div>
+                    <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                    <p>Price: Rs. 7,500,000</p>
+                    <p>Contact: 123-456-7890</p>
+                    <p>Gampaha</p>
+           
+    
+                </div>
+                <div class="ad">
+                    <img src="images/rr1.jpg" alt="Ad 1">
+                    <div class="verified">Rent</div>
+                    <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                    <p>Price: Rs. 110,000</p>
+                    <p>Contact: 123-456-7890</p>
+                    <p>Gampaha</p>
+                
+    
+                </div>
+                <div class="ad">
+                    <img src="images/rrr2.jpg" alt="Ad 1">
+                    <div class="verified">Rent</div>
+                    <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                    <p>Price: Rs. 60,000</p>
+                    <p>Contact: 123-456-7890</p>
+                    <p>Kaluthara</p>
+                    
+    
+                </div>
+                <div class="ad">
+                    <img src="images/rr3.jpg" alt="Ad 1">
+                    <div class="verified">Rent</div>
+                    <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                    <p>Price: Rs. 100,000</p>
+                    <p>Contact: 123-456-7890</p>
+                    <p>Gampaha</p>
+                    
+                </div>
+
+                     <!-- Additional ads can be added here -->
+                <span id="dots">...</span>
+                <div id="more" class="more-content">
+                </div>
+                <a href="listing1.html"><button id="seeMoreButton">See More</button></a>
+                
+        </section>
+    </section>
+    <hr size="auto">
+    <section class="sale">
+        <h2 class="h2">Sale</h2>
+        <section class="verified-ads">
+        
+        <div class="ads-row">
+            <div class="ad">
+                <img src="images/s1.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 7,500,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Gampaha</p>
+           
+            </div>
+            <div class="ad">
+                <img src="images/s2.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 10,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Colombo</p>
+                
+
+            </div>
+            <div class="ad">
+                <img src="images/s3.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 11,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Galle</p>
+      
+
+            </div>
+            <div class="ad">
+                <img src="images/s4.jpeg" alt="Ad 1">
+                <div class="verified">Sale</div>
+                <p>Beautiful plot of land in the countryside. Perfect for building your dream home.</p>
+                <p>Price: Rs. 8,000,000</p>
+                <p>Contact: 123-456-7890</p>
+                <p>Matara</p>
+                
+
+            </div>
+            <!-- Additional ads can be added here -->
+            <span id="dots">...</span>
+            <div id="more" class="more-content">
+            </div>
+            <a href="html new.html"><button id="seeMoreButton1">See More</button></a>
+        </div>
+    </section>
+    </section>
+    <!-- The Modal -->
+    <div id="inquiryModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Inquire About Ad</h2>
+            <form id="inquiryForm">
+                <label for="adId">Ad ID:</label>
+                <input type="text" id="adId" name="adId" readonly><br><br>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+                <input type="submit" value="Send Inquiry">
+            </form>
+        </div>
+    </div>
+   
+        <footer>
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <img src="images/logo.jpg" alt="Logo" />
+                </div>
+                <div class="footer-social-media">
+                    <h3>Social media</h3>
+                    <ul class="social-icons">
+                        <li><a href="#"><img src="images/fb.png" alt="Facebook" ></a></li>
+                        <li><a href="#"><img src="images/ins.png" alt="Instagram" ></a></li>
+                        <li><a href="#"><img src="images/in.png" alt="LinkedIn" ></a></li>
+                        <li><a href="#"><img src="images/yt.png" alt="YouTube" ></a></li>
+                    </ul>
+                </div>
+                <div class="footer-company">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Terms and Conditions</a></li>
+                        <li><a href="#">Privacy and policies</a></li>
+                        <li><a href="#">FAQs</a></li><br><br>
+                        <!-- Subscription form -->
+                     <form method="POST" action="submit_email.php" align="left">
+                     <input type="email" name="email" placeholder="Enter your email (For Offers)" required>
+                     <button type="submit">Subscribe</button>
+                     </form>
+
+                    </div>
+                     <div class="footer-contact">
+                     <h3>Contact us</h3>
+                     <ul>
+                        <li><span>&#9742;</span> +91 98765 43210</li>
+                        <li><span>&#9993;</span> info@example.com</li>
+                        <li><span>&#128205;</span> Lorem ipsum dolor sit amet</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright">
+                <p>Copyright © 2024 Website. All rights reserved.</p>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+       
+            
+               
